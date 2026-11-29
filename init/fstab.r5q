@@ -4,7 +4,9 @@
 # Based on the sm8150-common (gts6l) fstab for LineageOS 24.0, with the r5q
 # differences from the lineage-18.1 r5q tree: a real super partition, a
 # metadata partition (gts6l uses omr) and the prism/optics partitions.
-# TODO(firmware): compare with the stock vendor/etc/fstab.qcom of the Android 13 firmware.
+# Checked against the stock G770FXXS9HXA1 fstab.qcom: same partitions and paths. Not
+# carried over: Samsung's prism/optics (CSC) and keydata/keyrefuge (Samsung ODE) mounts,
+# and the legacy fileencryption=ice, replaced by metadata encryption as on gts6l.
 
 #<src>                                   <mnt_point>            <type>  <mnt_flags and options>                                                                                    <fs_mgr_flags>
 system                                   /system                ext4    ro,barrier=1                                                                                               wait,logical,first_stage_mount

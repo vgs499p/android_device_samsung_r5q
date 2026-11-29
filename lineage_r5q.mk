@@ -6,8 +6,6 @@
 # Inherit from those products. Most specific first.
 # 32-bit userspace is needed (stock camera stack is 32-bit on sm8150), so not _only.
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
-# The stock HIDL CAS service is shipped from the stock vendor (see sm8150-common)
-TARGET_REQUIRES_HIDL_CAS_HAL := false
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 
 # Inherit from r5q device
@@ -24,10 +22,10 @@ PRODUCT_MODEL := SM-G770F
 
 PRODUCT_GMS_CLIENTID_BASE := android-samsung
 
-# TODO(firmware): stock identifiers of the firmware the blobs are extracted from
-# (vendor ro.vendor.build.fingerprint), e.g.
-# PRODUCT_BUILD_PROP_OVERRIDES += \
-#     BuildDesc="r5qnaxx-user 13 TP1A.220624.014 G770FXX... release-keys" \
-#     BuildFingerprint=samsung/r5qnaxx/r5q:13/TP1A.220624.014/G770FXX...:user/release-keys \
-#     DeviceProduct=r5qnaxx \
-#     SystemName=r5qnaxx
+# Stock G770FXXS9HXA1 identifiers: all shipped blobs are from this build
+# (vendor ro.vendor.build.fingerprint; description in the matching format)
+PRODUCT_BUILD_PROP_OVERRIDES += \
+    BuildDesc="r5qnaxx-user 11 RP1A.200720.012 G770FXXS9HXA1 release-keys" \
+    BuildFingerprint=samsung/r5qnaxx/r5q:11/RP1A.200720.012/G770FXXS9HXA1:user/release-keys \
+    DeviceProduct=r5qnaxx \
+    SystemName=r5qnaxx
