@@ -44,8 +44,7 @@ TARGET_RECOVERY_FSTAB := $(DEVICE_PATH)/init/fstab.r5q
 # Display (stock ro.sf.lcd_density)
 TARGET_SCREEN_DENSITY := 420
 
-# Kernel
-TARGET_KERNEL_SOURCE := kernel/samsung/r5q
+# Kernel (sm8150-common kernel, lineage-24.0-r5q branch)
 TARGET_KERNEL_CONFIG := r5q_eur_open_defconfig
 
 # Properties

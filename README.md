@@ -34,12 +34,10 @@ checked. In order:
    (camera, fingerprint, audio, sensor configs, CAS) has to be built from the
    dependency closure of the stock HALs.
 2. **Boot image.** Done: header v2, offsets and `--board` from the stock boot.img.
-3. **Kernel.** `kernel/samsung/r5q` is Samsung's Android 13 source for SM-G770F.
-   The mirror used so far is unverified and should be checked against Samsung's
-   Open Source Release Center. Its defconfig enables Samsung security features
-   (`CONFIG_UH`, `CONFIG_PROCA`, `CONFIG_SECURITY_DEFEX`, `CONFIG_KNOX_NCM`) that
-   LineageOS Samsung kernels turn off, and it needs the toolchain setup the
-   gts6l kernel uses.
+3. **Kernel.** The gts6l sm8150 kernel (4.14.357, LineageOS backports) with the
+   r5q DTS overlays, Spectra camera driver and defconfig from Samsung's SM-G770F
+   source, on branch `lineage-24.0-r5q`. Every r5q driver option already exists in
+   that tree.
 4. **Stock values.** Security patch, build fingerprint, density and fstab are done.
    Still open: fingerprint sensor location and the partition sizes from the
    phone's own PIT.
