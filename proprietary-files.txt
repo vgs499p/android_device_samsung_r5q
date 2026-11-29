@@ -1,0 +1,4 @@
+# Blobs specific to r5q (SM-G770F), extracted from the stock vendor image.
+# TODO(firmware): fill from the Android 13 stock firmware. Files shared with
+# sm8150-common are listed there; that list was made from Android 11 gts6l blobs
+# and has to be checked against the r5q vendor image as well.

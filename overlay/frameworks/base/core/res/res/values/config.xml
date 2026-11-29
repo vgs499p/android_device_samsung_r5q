@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    SPDX-FileCopyrightText: 2020-2026 The LineageOS Project
+    SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <!-- Centre punch-hole camera; values from the lineage-18.1 r5q tree -->
+    <string name="config_mainBuiltInDisplayCutout">M 0,0 H -14.85714285714286 V 35.42857142857143 H 14.85714285714286 V 0 H 0 Z @dp</string>
+    <bool name="config_fillMainBuiltInDisplayCutout">true</bool>
+    <dimen name="rounded_corner_radius">71px</dimen>
+</resources>
