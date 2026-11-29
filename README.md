@@ -28,11 +28,10 @@ features and S Pen packages are gated (`TARGET_SAMSUNG_HAS_SUPER_PARTITION`,
 `TODO(firmware)` and `TODO(device)` comments mark every value that still has to be
 checked. In order:
 
-1. **Vendor blobs.** `proprietary-files.txt` is still empty. 295 of the 323 common
-   entries exist in the r5q vendor image; the 28 that do not (CAS service, sensor
-   configs, `sec_nvm`, `libqmiextservices`) are r5q- or gts6l-specific. The r5q list
-   (camera, fingerprint, audio, sensor configs, CAS) has to be built from the
-   dependency closure of the stock HALs.
+1. **Vendor blobs.** `proprietary-files.txt` lists 150 r5q blobs (camera, audio,
+   NFC, CAS, sensor and media configs) from the dependency closure of the stock
+   HALs; the gts6l fixups were carried over where the same files need them. Not
+   yet included: Samsung's camera `unihal` service. Untested until the first build.
 2. **Boot image.** Done: header v2, offsets and `--board` from the stock boot.img.
 3. **Kernel.** The gts6l sm8150 kernel (4.14.357, LineageOS backports) with the
    r5q DTS overlays, Spectra camera driver and defconfig from Samsung's SM-G770F
