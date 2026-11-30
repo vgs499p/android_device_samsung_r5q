@@ -78,6 +78,7 @@ vendor/lib/libdualcam_optical_zoom.so
 vendor/lib/libdualcapture.so
 vendor/lib/libmpbase.so
 vendor/lib/libprotobuf-cpp-full-3.9.1.so
+vendor/lib64/libprotobuf-cpp-full-3.9.1.so
 vendor/lib/libqcwrappercommon.so
 vendor/lib/libsensorlistener.so;DISABLE_CHECKELF
 vendor/lib/libthermalclient.so
