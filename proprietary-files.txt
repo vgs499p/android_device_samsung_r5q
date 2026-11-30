@@ -166,3 +166,18 @@ vendor/etc/sensors/config/msmnile_ak991x_mst_0.json
 vendor/etc/sensors/config/msmnile_lsm6dsm_0.json
 vendor/etc/sensors/config/msmnile_lsm6dsm_1.json
 vendor/etc/sensors/config/msmnile_tmd4907_0.json
+
+# DRM (needed by the common liboemcrypto on r5q)
+vendor/lib/libminkdescriptor.so
+vendor/lib/libminksocket.so
+vendor/lib/libqcbor.so
+vendor/lib/libtrustedapploader.so
+vendor/lib64/libminkdescriptor.so
+vendor/lib64/libminksocket.so
+vendor/lib64/libqcbor.so
+vendor/lib64/libtrustedapploader.so
+
+# RIL (needed by the common libsec-ril on r5q)
+vendor/lib64/libSemDataProps.so
+vendor/lib64/libSemTelephonyProps.so
+vendor/lib64/libqmiservices-ext.so
