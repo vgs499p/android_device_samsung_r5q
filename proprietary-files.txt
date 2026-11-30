@@ -159,7 +159,6 @@ vendor/etc/libnfc-nxp.conf
 vendor/etc/nfc/libnfc-nxp_RF.conf
 vendor/firmware/nfc/libpn553_fw.so
 vendor/lib64/nfc_nci_nxp.so
-vendor/lib64/vendor.nxp.nxpnfc@1.0.so
 vendor/lib64/vendor.nxp.nxpnfc@1.1.so
 
 # Sensors (configs)
