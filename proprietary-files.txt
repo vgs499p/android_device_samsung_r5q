@@ -121,11 +121,6 @@ vendor/lib64/camera/fdconfigvideolite.bin
 # Camera (firmware)
 vendor/firmware/CAMERA_ICP.elf
 
-# CAS
-vendor/bin/hw/android.hardware.cas@1.2-service-lazy
-vendor/etc/init/android.hardware.cas@1.2-service-lazy.rc
-vendor/etc/vintf/manifest/android.hardware.cas@1.2-service-lazy.xml
-
 # Audio (configs)
 vendor/etc/audio_io_policy.conf
 vendor/etc/audio_platform_info.xml

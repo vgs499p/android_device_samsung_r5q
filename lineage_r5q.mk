@@ -3,8 +3,8 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-# CAS: use the stock lazy android.hardware.cas@1.2 service, not the 32-bit one from
-# source. Read by base_vendor.mk, so it must be set before the inherits below.
+# CAS: device.mk adds the lazy service instead of the always-running one.
+# Read by base_vendor.mk, so it must be set before the inherits below.
 TARGET_REQUIRES_HIDL_CAS_HAL := false
 
 # Inherit from those products. Most specific first.
