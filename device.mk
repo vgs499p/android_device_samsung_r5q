@@ -6,10 +6,6 @@
 # Inherit from sm8150-common
 $(call inherit-product, device/samsung/sm8150-common/common.mk)
 
-# CAS (built from source; LineageOS 23.2 cannot pair the stock prebuilt with it)
-PRODUCT_PACKAGES += \
-    android.hardware.cas@1.2-service-lazy
-
 # Shipping API level (stock ro.product.first_api_level)
 PRODUCT_SHIPPING_API_LEVEL := 29
 

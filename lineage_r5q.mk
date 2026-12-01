@@ -3,7 +3,8 @@
 # SPDX-License-Identifier: Apache-2.0
 #
 
-# CAS: device.mk adds the lazy service instead of the always-running one.
+# CAS: only the AIDL service (com.android.hardware.cas). The HIDL 1.2 service is
+# 32-bit and the 23.2 image generator only asks for 64-bit variants of it.
 # Read by base_vendor.mk, so it must be set before the inherits below.
 TARGET_REQUIRES_HIDL_CAS_HAL := false
 
