@@ -8,4 +8,8 @@
     <string name="config_mainBuiltInDisplayCutout">M 0,0 H -14.85714285714286 V 35.42857142857143 H 14.85714285714286 V 0 H 0 Z @dp</string>
     <bool name="config_fillMainBuiltInDisplayCutout">true</bool>
     <dimen name="rounded_corner_radius">71px</dimen>
+
+    <!-- Status bar height, clearing the punch hole; values from the lineage-18.1 r5q tree -->
+    <dimen name="status_bar_height_portrait">90px</dimen>
+    <dimen name="status_bar_height_landscape">29dp</dimen>
 </resources>
