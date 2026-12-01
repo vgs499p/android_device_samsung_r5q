@@ -5,6 +5,10 @@
 
 # Inherit from those products. Most specific first.
 # 32-bit userspace is needed (stock camera stack is 32-bit on sm8150), so not _only.
+# CAS: use the stock lazy android.hardware.cas@1.2 service, not the 32-bit one from
+# source. Read by base_vendor.mk, so it must be set before the inherits below.
+TARGET_REQUIRES_HIDL_CAS_HAL := false
+
 $(call inherit-product, $(SRC_TARGET_DIR)/product/core_64_bit.mk)
 $(call inherit-product, $(SRC_TARGET_DIR)/product/full_base_telephony.mk)
 

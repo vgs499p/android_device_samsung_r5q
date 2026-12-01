@@ -52,6 +52,3 @@ TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 
 # Security patch (stock ro.vendor.build.security_patch, G770FXXS9HXA1)
 VENDOR_SECURITY_PATCH := 2024-02-01
-
-# CAS: the stock lazy android.hardware.cas@1.2 service is used, not the one from source
-TARGET_REQUIRES_HIDL_CAS_HAL := false
