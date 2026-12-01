@@ -3,7 +3,7 @@ bluetooth.device.default_name=Galaxy S10 Lite
 
 # Fingerprint (optical under-display)
 ro.vendor.fingerprint.type=udfps_optical
-# TODO(device): "x|y|radius" in portrait pixels, from
-# /sys/class/fingerprint/fingerprint/position on stock (see gts6l vendor.prop)
-#ro.vendor.fingerprint.sensor_location=
+# "x|y|radius" in portrait pixels: a 185 px sensor at (447, 2009), as in the
+# LineageOS 18.1 r5q tree (FOD_SENSOR_X/Y/SIZE)
+ro.vendor.fingerprint.sensor_location=540|2101|92
 ro.vendor.fingerprint.request_touch_event=true
