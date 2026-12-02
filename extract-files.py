@@ -107,6 +107,10 @@ blob_fixups: blob_fixups_user_type = {
     # The provider registers ISehCameraProvider itself; drop only the init interface declaration
     'vendor/etc/init/vendor.samsung.hardware.camera.provider@4.0-service.rc': blob_fixup()
         .regex_replace(r'\s*interface vendor\.samsung\.hardware\.camera\.provider@4\.0::ISehCameraProvider legacy/0', ''),
+    # Only android.hardware.nfc is declared in the VINTF manifest; the service
+    # carries on when its NXP extension interface cannot register
+    'vendor/etc/init/nxp.android.hardware.nfc@1.1-service.rc': blob_fixup()
+        .regex_replace(r'\s*interface vendor\.nxp\.nxpnfc@1\.[01]::INxpNfc default', ''),
     # Android 17 replaces the legacy A2DP HAL module with the Bluetooth audio AIDL one.
     # The stock policy has no USB module (the stock HAL handled USB audio itself): add the AOSP one.
     'vendor/etc/audio_policy_configuration.xml': blob_fixup()
