@@ -50,5 +50,8 @@ TARGET_KERNEL_CONFIG := r5q_eur_open_defconfig
 # Properties
 TARGET_VENDOR_PROP += $(DEVICE_PATH)/vendor.prop
 
+# VINTF
+DEVICE_MANIFEST_FILE += $(DEVICE_PATH)/vintf/android.hardware.nfc@1.2-service.xml
+
 # Security patch (stock ro.vendor.build.security_patch, G770FXXS9HXA1)
 VENDOR_SECURITY_PATCH := 2024-02-01
